@@ -15,6 +15,8 @@
 		C758503A2A6E286600AE21F5 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C75850392A6E286600AE21F5 /* ContentView.swift */; };
 		C758503C2A6E286700AE21F5 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C758503B2A6E286700AE21F5 /* Assets.xcassets */; };
 		C758503F2A6E286700AE21F5 /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = C758503E2A6E286700AE21F5 /* Preview Assets.xcassets */; };
+		C77070FF30BB1E7500AFFF35 /* AppRouter.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77070FE30BB1E7500AFFF35 /* AppRouter.swift */; };
+		C770710030BB1E7500AFFF35 /* AppRoute.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77070FD30BB1E7500AFFF35 /* AppRoute.swift */; };
 		C77BDC632AE0A49800EFC9C3 /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77BDC622AE0A49800EFC9C3 /* SignUpView.swift */; };
 		C77BDC652AE0A5B300EFC9C3 /* SignUpViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77BDC642AE0A5B300EFC9C3 /* SignUpViewModel.swift */; };
 		C77BDC952AE0E1E100EFC9C3 /* AuthenticationRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C77BDC942AE0E1E100EFC9C3 /* AuthenticationRootView.swift */; };
@@ -22,10 +24,8 @@
 		C7842C0F2CDDA009002EAEED /* CalendarWeekView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7842C0E2CDDA009002EAEED /* CalendarWeekView.swift */; };
 		C7842C112CDDA4BC002EAEED /* Date+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7842C102CDDA4BC002EAEED /* Date+Extensions.swift */; };
 		C7842C132CE58DC6002EAEED /* CalendarWeekViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C7842C122CE58DC6002EAEED /* CalendarWeekViewModel.swift */; };
-		C798A0282D094CC300E6B208 /* Coordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C798A0272D094CC300E6B208 /* Coordinator.swift */; };
 		C798A02A2D094D3100E6B208 /* NavigationContext.swift in Sources */ = {isa = PBXBuildFile; fileRef = C798A0292D094D3100E6B208 /* NavigationContext.swift */; };
 		C798A02C2D094F8500E6B208 /* NavController.swift in Sources */ = {isa = PBXBuildFile; fileRef = C798A02B2D094F8500E6B208 /* NavController.swift */; };
-		C798A02E2D0951CE00E6B208 /* AppCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = C798A02D2D0951CE00E6B208 /* AppCoordinator.swift */; };
 		C798F5B12D152DC100BF3433 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C798F5B02D152DC100BF3433 /* AppDelegate.swift */; };
 		C798F5B32D152E3D00BF3433 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = C798F5B22D152E3D00BF3433 /* SceneDelegate.swift */; };
 		C7A83EC7304BC40700191AFE /* Reunion Core in Frameworks */ = {isa = PBXBuildFile; productRef = C7A83EC6304BC40700191AFE /* Reunion Core */; };
@@ -55,6 +55,8 @@
 		C758503B2A6E286700AE21F5 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		C758503E2A6E286700AE21F5 /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
 		C75B1C1C2B13E75300EF21D5 /* pauga-family-reunion-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "pauga-family-reunion-Info.plist"; sourceTree = SOURCE_ROOT; };
+		C77070FD30BB1E7500AFFF35 /* AppRoute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRoute.swift; sourceTree = "<group>"; };
+		C77070FE30BB1E7500AFFF35 /* AppRouter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppRouter.swift; sourceTree = "<group>"; };
 		C77BDC622AE0A49800EFC9C3 /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
 		C77BDC642AE0A5B300EFC9C3 /* SignUpViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpViewModel.swift; sourceTree = "<group>"; };
 		C77BDC942AE0E1E100EFC9C3 /* AuthenticationRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthenticationRootView.swift; sourceTree = "<group>"; };
@@ -62,10 +64,8 @@
 		C7842C0E2CDDA009002EAEED /* CalendarWeekView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarWeekView.swift; sourceTree = "<group>"; };
 		C7842C102CDDA4BC002EAEED /* Date+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Date+Extensions.swift"; sourceTree = "<group>"; };
 		C7842C122CE58DC6002EAEED /* CalendarWeekViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CalendarWeekViewModel.swift; sourceTree = "<group>"; };
-		C798A0272D094CC300E6B208 /* Coordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Coordinator.swift; sourceTree = "<group>"; };
 		C798A0292D094D3100E6B208 /* NavigationContext.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavigationContext.swift; sourceTree = "<group>"; };
 		C798A02B2D094F8500E6B208 /* NavController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NavController.swift; sourceTree = "<group>"; };
-		C798A02D2D0951CE00E6B208 /* AppCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppCoordinator.swift; sourceTree = "<group>"; };
 		C798F5B02D152DC100BF3433 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		C798F5B22D152E3D00BF3433 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		C7A83EC8304BC52B00191AFE /* Reunion Core */ = {isa = PBXFileReference; lastKnownFileType = wrapper; name = "Reunion Core"; path = "pauga family reunion/Packages/Reunion Core"; sourceTree = "<group>"; };
@@ -218,20 +218,12 @@
 		C798A0262D094CA800E6B208 /* Navigation */ = {
 			isa = PBXGroup;
 			children = (
-				C798F5AD2D14E15E00BF3433 /* Coordinators */,
-				C798A0272D094CC300E6B208 /* Coordinator.swift */,
+				C77070FD30BB1E7500AFFF35 /* AppRoute.swift */,
+				C77070FE30BB1E7500AFFF35 /* AppRouter.swift */,
 				C798A0292D094D3100E6B208 /* NavigationContext.swift */,
 				C798A02B2D094F8500E6B208 /* NavController.swift */,
 			);
 			path = Navigation;
-			sourceTree = "<group>";
-		};
-		C798F5AD2D14E15E00BF3433 /* Coordinators */ = {
-			isa = PBXGroup;
-			children = (
-				C798A02D2D0951CE00E6B208 /* AppCoordinator.swift */,
-			);
-			path = Coordinators;
 			sourceTree = "<group>";
 		};
 		C7ACD7822E6628D600F5EA15 /* Events */ = {
@@ -389,12 +381,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				C77070FF30BB1E7500AFFF35 /* AppRouter.swift in Sources */,
+				C770710030BB1E7500AFFF35 /* AppRoute.swift in Sources */,
 				C77BDC972AE0E1F000EFC9C3 /* AuthenticationRootViewModel.swift in Sources */,
-				C798A0282D094CC300E6B208 /* Coordinator.swift in Sources */,
 				C77BDC952AE0E1E100EFC9C3 /* AuthenticationRootView.swift in Sources */,
 				C7C119CB2CD83EB0000B12C4 /* View+Extensions.swift in Sources */,
 				C798A02C2D094F8500E6B208 /* NavController.swift in Sources */,
-				C798A02E2D0951CE00E6B208 /* AppCoordinator.swift in Sources */,
 				C7C119C92CD83C0E000B12C4 /* UserDetailView.swift in Sources */,
 				C740170A2BE9BAC300A37AE5 /* UserDetailEditView.swift in Sources */,
 				F7254D552B2BFD2100F10816 /* SignInViewModel.swift in Sources */,
