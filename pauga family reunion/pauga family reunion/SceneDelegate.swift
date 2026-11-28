@@ -13,7 +13,6 @@ import Reunion_Core
 class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     
     var window: UIWindow?
-    let appCoordinator = AppCoordinator()
     let userService = UserService.shared
     
     
@@ -22,7 +21,6 @@ class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         
         if let windowScene = scene as? UIWindowScene {
             let window = UIWindow(windowScene: windowScene)
-            window.rootViewController = appCoordinator.navigationContext
             self.window = window
             window.makeKeyAndVisible()
         }
